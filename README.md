@@ -203,6 +203,60 @@ npm run build
 
 构建文件将生成在 `dist/` 目录
 
+### ☁️ Vercel 部署（推荐）
+
+Vercel 提供免费的前端托管服务，非常适合部署本项目的 Web 版本。
+
+#### 方式一：一键部署
+
+点击下方按钮，快速部署到 Vercel：
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/a1084772800/zhouwenwang&root-directory=zhouwenwang-divination)
+
+#### 方式二：手动部署
+
+1. **Fork 本仓库**到你的 GitHub 账号
+
+2. **登录 Vercel**
+   - 访问 [vercel.com](https://vercel.com)
+   - 使用 GitHub 账号登录
+
+3. **导入项目**
+   - 点击 "New Project"
+   - 选择你 Fork 的仓库
+   - 在配置页面进行以下设置：
+
+4. **项目配置**（重要）
+
+   | 配置项 | 值 |
+   |--------|-----|
+   | **Root Directory** | `zhouwenwang-divination` |
+   | **Framework Preset** | Vite |
+   | **Build Command** | `npm run build` |
+   | **Output Directory** | `dist` |
+   | **Install Command** | `npm install` |
+
+5. **环境变量配置**（可选）
+
+   如果不使用后端代理服务，可以直接在 Vercel 中配置环境变量：
+
+   | 变量名 | 值 |
+   |--------|-----|
+   | `VITE_GEMINI_API_KEY` | 你的 Google Gemini API 密钥 |
+
+   > ⚠️ **安全提示**: 直接在前端使用 API 密钥会暴露在客户端代码中，建议仅用于个人使用或测试。生产环境推荐部署后端代理服务。
+
+6. **点击 Deploy** 开始部署
+
+部署完成后，Vercel 会提供一个免费的域名（如 `your-project.vercel.app`）供访问。
+
+#### Vercel 部署注意事项
+
+- **前端部署**: Vercel 主要用于部署前端应用。如需后端 API 代理服务，需要单独部署后端或使用 Vercel Serverless Functions
+- **自定义域名**: 在 Vercel 项目设置中可以绑定自定义域名
+- **自动部署**: 每次推送到 main 分支时，Vercel 会自动重新部署
+- **预览环境**: 每个 Pull Request 都会生成独立的预览链接
+
 ### 桌面应用打包
 
 #### Windows 打包
