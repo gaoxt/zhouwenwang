@@ -89,6 +89,14 @@
 - **雷佳音** (当代) - 知名演员，诚恳接地气的朴实风格
 - **刘小光** (当代) - 东北二人转演员，浓厚东北味儿的幽默解读
 
+## 🌐 在线体验
+
+无需本地配置 Node.js 或 Gemini API 密钥，可直接输入问题或上传手掌照片体验六爻、奇门、八字、手相、周公解梦与人生 K 线图：
+
+[![在 Socialistic 在线体验周文王占卜系统](https://socialistic.ai/api/embed/zhouwenwang-ff9784?lang=zh)](https://socialistic.ai/zh/skill/zhouwenwang-ff9784?utm_source=github&utm_medium=readme&utm_campaign=20270101-divination-skills&utm_content=badge)
+
+[在线运行周文王占卜解读运势](https://socialistic.ai/zh/skill/zhouwenwang-ff9784?utm_source=github&utm_medium=readme&utm_campaign=20270101-divination-skills&utm_content=hyperlink)
+
 ## 🚀 安装步骤
 
 ### 环境要求
